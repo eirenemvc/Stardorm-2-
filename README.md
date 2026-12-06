@@ -1,4 +1,4 @@
-# Stardorm – Dorm management for landlords and dormers
+# Stardorm – Dorm management for landlords and tenants
 IT 314 Final Project (Track: System Management). Stack: HTML, CSS, vanilla JavaScript, Node.js + Express.
 
 ## Run

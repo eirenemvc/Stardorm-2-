@@ -27,5 +27,4 @@ Dormer: dashboard with spending chart and allowance forecast, join by code, pay 
 | Buttons, cards, charts, pop-ups (shared code) | `public/js/core.js` |
 | Sidebar, top bar, page switching | `public/app.js` |
 
-## Roles (fill in for your group of 3)
-Developer (backend): ____  |  Developer (frontend): ____  |  Designer / QA / documentation: ____
+
